@@ -3,8 +3,8 @@ Restyled can use any publicly `docker-pull`-able image for a Restyler. This mean
 For example, if you require a 3rd party package that we can't install in our image:
 
 ```dockerfile
-FROM restyled/restyler-prettier:v2.8.7-1
-RUN cd /app && npm install @foo/bar
+FROM restyled/restyler-prettier:v2.8.7-1  # start with out image
+RUN cd /app && npm install @foo/bar       # add whatever you need
 ```
 
 ```console
