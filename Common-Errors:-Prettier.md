@@ -2,7 +2,7 @@
 
 ### Cannot find module '@...'
 
-This typically occurs because you are attempting import a module from a 3rd party package that provides some plugin or shared rules or configuration. Such plugins are not installed in the environment where Restyled runs `prettier`. You can find the list of packages we pre-install in the Restyler's [`package.json`](https://github.com/restyled-io/restylers/blob/main/prettier/package.json).
+This happens when you import a module from a 3rd party package that provides some plugin or shared rules or configuration. Such plugins are not installed in the environment where Restyled runs `prettier`. You can find the list of packages we pre-install in the Restyler's [`package.json`](https://github.com/restyled-io/restylers/blob/main/prettier/package.json).
 
 For security reasons, Restylers are run in a restricted environment. Part of this restriction is no networking; this means 3rd party tools cannot be installed on demand and anything your project needs must be repository-local or come pre-installed in the Restyler image.
 
