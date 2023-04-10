@@ -16,6 +16,7 @@
   - Specific Restylers
     - [Brittany](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Brittany)
     - [HLint](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-HLint)
+    - [Prettier](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Prettier)
     - [Rustfmt](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Rustfmt)
     - [Stylish Haskell](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Stylish-Haskell)
 - Reference
@@ -23,6 +24,7 @@
   - [Restyler Info](https://github.com/restyled-io/restyled.io/wiki/Restyler-Info-Yaml)
   - [Running Locally](https://github.com/restyled-io/restyled.io/wiki/Running-Restyled-Locally)
   - [Applying Fixes Locally](https://github.com/restyled-io/restyled.io/wiki/Applying-Fixes-Locally)
+  - [Using a Custom Restyler Image](https://github.com/restyled-io/restyled.io/wiki/Using-a-Custom-Restyler-Image)
 - Development
   - [Contributing to Restyled](https://github.com/restyled-io/restyled.io/wiki/Contributing-to-Restyled)
   - [Adding a Restyler](https://github.com/restyled-io/restyled.io/wiki/Adding-a-Restyler)
