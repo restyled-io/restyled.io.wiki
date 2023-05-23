@@ -9,7 +9,7 @@
 - Common Errors
   - [Configuration errors](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-.restyled.yaml)
   - [Restyle Errors](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error)
-  - [Restyle Error 137](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyler-Error-137)
+  - [Restyle Error 137](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error-137)
   - [Push Rejected](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Push-Rejected)
   - [Labels or Ignore Labels not working](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Labels-or-Ignore-Labels-not-working)
   - [Restyle PR not created](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-PR-not-created)
