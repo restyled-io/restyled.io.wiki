@@ -20,9 +20,8 @@ chmod +x ~/.local/bin/restyle-path
 % restyle-path -h
 Usage: restyle-path [-t] [-p] [-d] <path...>
 Options:
-  -t            Docker tag of restyled/restyler image to run. Default is
-                master-final, which is continiously built on CI of our master
-                branch.
+  -t            Docker tag of restyled/restyler image to run. Default is edge,
+                which is continuously built on CI of our main branch.
 
   -p            Instruct restyle-path to explicitly pull this image, even if it
                 exists locally already.
