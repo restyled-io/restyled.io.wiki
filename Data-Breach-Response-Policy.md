@@ -36,5 +36,6 @@ Restyled routinely monitors for patched vulnerabilities in the software and infr
 | Description | Action |
 | --- | --- |
 | [CVE-2019-5736](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2019-5736) runc through 1.0-rc6, as used in Docker before 18.09.2 and other products, allows attackers to overwrite the host runc binary | Re-created restyle machines with docker-18.09.2 |
+| [2022.08 Attack on Forked PRs](https://github.com/restyled-io/restyled.io/wiki/2022.08.03-Attack-on-Forked-PRs): Restyled was identified as a potential vector for exfiltrating secrets from your GitHub Actions environment | The vector was closed; no evidence of exploit found |
 
 
