@@ -10,7 +10,7 @@ Have `~/.local/bin` (or equivalent) on `$PATH`.
 
 ```console
 curl -o ~/.local/bin/restyle-path \
-  https://raw.githubusercontent.com/restyled-io/restyler/master/bin/restyle-path
+  https://raw.githubusercontent.com/restyled-io/restyler/main/bin/restyle-path
 chmod +x ~/.local/bin/restyle-path
 ```
 
