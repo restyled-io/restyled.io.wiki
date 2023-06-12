@@ -24,6 +24,7 @@ include: []
 interpreters: []
 supports_arg_sep: true
 supports_multiple_path: true
+run_as_filter: false
 documentation: []
 metadata:
   languages: []
@@ -53,10 +54,12 @@ metadata:
 | `interpreters` | `[interpreter]` | `[]` | [Interpreters](http://docs.restyled.io/restyler/restyler-0.2.0.0/Restyler-Config-Interpreter.html) to match extension-less files this Restyler should operate on |
 | `supports_arg_sep` | `bool` | `true` | Does this Restyler support `--` to separate paths from options? |
 | `supports_multiple_path` | `bool` | `true` | Does this Restyler accept multiple paths at once? |
+| `run_as_filter` | `bool` | `false` | Capture the tool's `stdout` and rewrite the file ourselves? |
 | `documentation` | `[string]` | `[]` | URLs to documentation that is useful during configuration or trouble-shooting |
 | `metadata` | `Metadata` | |
 | `metadata.languages` | `[string]` | `[]` | Free-form names of languages this Restyler supports |
 | `metadata.tests` | `[Test]` | `[]` | |
+| `metadata.tests[].name`** | `string` | none | Descriptive name for the test, otherwise `Test #{N}` is used |
 | `metadata.tests[].support`** | `Support` | none | Support file (e.g. `.rubocop.yaml`) needed for the test |
 | `metadata.tests[].support.path` | `string` | **required** | Name of the file |
 | `metadata.tests[].support.contents` | `string` | **required** | Contents of the file |
