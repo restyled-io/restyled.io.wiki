@@ -29,7 +29,8 @@ documentation: []
 metadata:
   languages: []
   tests:
-    - support:
+    - name: Description of this test case
+      support:
         path: x.conf
         contents: |
           Content for x.conf
