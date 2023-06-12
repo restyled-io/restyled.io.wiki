@@ -60,7 +60,7 @@ metadata:
 | `metadata` | `Metadata` | |
 | `metadata.languages` | `[string]` | `[]` | Free-form names of languages this Restyler supports |
 | `metadata.tests` | `[Test]` | `[]` | |
-| `metadata.tests[].name`** | `string` | none | Descriptive name for the test, otherwise `Test #{N}` is used |
+| `metadata.tests[].name` | `string` | none | Descriptive name for the test, otherwise `Test #{N}` is used |
 | `metadata.tests[].support`** | `Support` | none | Support file (e.g. `.rubocop.yaml`) needed for the test |
 | `metadata.tests[].support.path` | `string` | **required** | Name of the file |
 | `metadata.tests[].support.contents` | `string` | **required** | Contents of the file |
