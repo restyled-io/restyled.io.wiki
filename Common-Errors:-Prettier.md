@@ -12,7 +12,7 @@ We are happy to accept PRs that add popular, project-agnostic packages to the Re
 
 Restyled also supports [custom Restyler images](https://github.com/restyled-io/restyled.io/wiki/Using-a-Custom-Restyler-Image), in which you can install whatever software you like.
 
-### `exec: "prettier-with-tailwindcss": executable file not found in $PATH: unknown.`
+### "prettier-with-tailwindcss": executable file not found in $PATH
 
 We recently added a new executable to the `prettier` restyler to support tailwindcss users. This mean modifying the manifests such that that command is used. Provided you're using a recent enough `restyled/restyler-prettier` image, that's all fine.
 
