@@ -20,6 +20,7 @@
     - [HLint](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-HLint)
     - [Prettier](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Prettier)
     - [Rustfmt](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Rustfmt)
+    - [Scalafmt](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Scalafmt)
     - [Stylish Haskell](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Stylish-Haskell)
 - Reference
   - [Restyler Versions](https://github.com/restyled-io/restyled.io/wiki/Restyler-Versions)
