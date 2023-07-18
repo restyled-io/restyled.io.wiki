@@ -31,6 +31,7 @@
 - Development
   - [Contributing to Restyled](https://github.com/restyled-io/restyled.io/wiki/Contributing-to-Restyled)
   - [Adding a Restyler](https://github.com/restyled-io/restyled.io/wiki/Adding-a-Restyler)
+  - [Adding a Restyler](https://github.com/restyled-io/restyled.io/wiki/Updating-a-Restyler)
 - Policies
   - [Privacy Policy](https://github.com/restyled-io/restyled.io/wiki/Privacy-Policy)
   - [Data Breach Response Policy](https://github.com/restyled-io/restyled.io/wiki/Data-Breach-Response-Policy)
