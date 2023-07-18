@@ -10,6 +10,7 @@
   - [Plan Upgrade Required](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Plan-Upgrade-Required)
   - [Configuration errors](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-.restyled.yaml)
   - [Restyle Errors](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error)
+  - [Restyle Error 127](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error-127)
   - [Restyle Error 137](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error-137)
   - [Push Rejected](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Push-Rejected)
   - [Labels or Ignore Labels not working](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Labels-or-Ignore-Labels-not-working)
