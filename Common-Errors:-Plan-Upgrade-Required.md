@@ -9,7 +9,7 @@ If using a plan like _Solo_, which is limited to one private repository, Restyle
 
 ### Preventing error statuses on Pull Requests
 
-When using a limited private repository plan, if your installation is still configured to send events for all repositories, you will receive this error on all Pull Requests in your non-enabled repositories. To prevent that, adjust the repositories configuration in you installation settings:
+When using a limited private repository plan, if your installation is still configured to send events for all repositories, you will receive this error on all Pull Requests in your non-enabled repositories. To prevent that, adjust the repositories configuration in your installation settings:
 
 - Navigate to https://github.com/settings/installations
 - Locate the Restyled item under _Installed GitHub Apps_, click _Configure_
