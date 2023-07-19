@@ -302,6 +302,16 @@ in [Available Restylers](https://docs.restyled.io/available-restylers/).
 Note that the `enabled` key is not inherited. Adding an item to this list, without specifying
 `enabled: false`, automatically enables that Restyler.
 
+In string form, prefixing the name with `!` is short-hand for disabling. The following two
+configurations are equivalent:
+
+```yaml
+restylers:
+  - "!astyle"  # quoting is required for this
+  - astyle:
+      enabled: false
+```
+
 #### Wildcard
 
 The special value `*` (wildcard) means _all Restylers not configured_. One wildcard
@@ -370,8 +380,7 @@ Examples:
 
   ```yaml
   restylers:
-    - astyle:
-        enabled: false
+    - "!astyle"
     - "*"
   ```
 
