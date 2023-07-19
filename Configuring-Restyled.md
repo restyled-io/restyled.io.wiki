@@ -194,7 +194,7 @@ labels:
 
 :warning: [Labels may not always be respected][labels_caveat].
 
-## Ignore Authors
+### Ignore Authors
 
 ```yaml
 ignore_authors:
@@ -205,7 +205,7 @@ Authors to ignore, supports globs.
 
 PRs opened by authors whose login matches any patterns will be ignored by Restyled.
 
-## Ignore Branches
+### Ignore Branches
 
 ```yaml
 ignore_branches:
