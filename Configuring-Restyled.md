@@ -194,6 +194,28 @@ labels:
 
 :warning: [Labels may not always be respected][labels_caveat].
 
+## Ignore Authors
+
+```yaml
+ignore_authors:
+  - "*[bot]"
+```
+
+Authors to ignore, supports globs.
+
+PRs opened by authors whose login matches any patterns will be ignored by Restyled.
+
+## Ignore Branches
+
+```yaml
+ignore_branches:
+  - "renovate/*"
+```
+
+Branches to ignore, supports globs.
+
+PRs whose head branches match any patterns will be ignored by Restyled.
+
 ### Ignore labels
 
 ```yaml
@@ -201,9 +223,9 @@ ignore_labels:
   - restyled-ignore
 ```
 
-Labels to ignore.
+Labels to ignore, supports globs.
 
-PRs with any of these labels will be ignored by Restyled.
+PRs labels match any patterns will be ignored by Restyled.
 
 :warning: [Labels may not always be respected][labels_caveat].
 
