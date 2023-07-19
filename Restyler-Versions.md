@@ -31,7 +31,8 @@ In a specific Restyler, you can re-specify its default image:
 ```yaml
 restylers:
   - brittany:
-      image: restyled/restyler-brittany:v0.11.0.0
+      image:
+        tag: v0.11.0.0
 ```
 
 From then on, regardless of how the default Restylers set changes, this Restyler will always run this image, until you change it.
@@ -51,7 +52,8 @@ When/if we're making major updates, we will likely release a Restyler image befo
 ```yaml
 restylers:
   - brittany:
-      image: restyled/restyler-brittany:vX.Y.Z-beta
+      image:
+        tag: vX.Y.Z-beta
 ```
 
 ### Series Images
@@ -63,15 +65,8 @@ If a given auto-formatter uses semantic versioning, its Restyler images will hav
 ```yaml
 restylers:
   - clang-format:
-      image: restyled/restylers-clang-format:v16
-```
-
-Making use of a fields-style `image` value can make this even terser:
-
-```yaml
-restylers:
-  - clang-format:
-      image: {tag: v16}
+      image:
+        tag: v16
 ```
 
 ### Use your own image(s)
