@@ -387,11 +387,31 @@ Valid keys in the _override object_ are:
   Extension-less files will be Restyled if they match interpreter(s) given
   here. Valid values are `sh`, `bash`, `python`, and `ruby`.
 
-Less-commonly needed:
+- `image`: string|object
 
-- `image`: string
+  The Docker image to run. Can be anything publicly pull-able. This can be
+  a full image, or you can override individual parts.
 
-  The Docker image to run. Can be anything publicly pull-able.
+  ```yaml
+  restylers:
+    - clang-format:
+        image: ghcr.io/my-org/clang-format:edge
+
+    - clang-format:
+        # these are the available keys, multiple can be given, all
+        # are optional with defaults coming from the manifest
+        registry: restyled
+        name: restyler-clang-format
+        tag: v16.0.1
+
+    - clang-format:
+        # equivalent to restyled/restyler-clang-format:v16
+        image:
+          tag: v16
+  ```
+
+  See [Restyler Versions](https://github.com/restyled-io/restyled.io/wiki/Restyler-Versions#series-images) for
+  more details about so-called "series images", such as the `v16` tag shown above.
 
 - `command`: string or array of string
 
