@@ -54,6 +54,26 @@ restylers:
       image: restyled/restyler-brittany:vX.Y.Z-beta
 ```
 
+### Series Images
+
+Users may want to always run the latest version of some formatter, but don't want to implicitly update to a new major version, as that could break things they're not ready to fix. To support this use-case, Restyled builds and releases so-called "series images".
+
+If a given auto-formatter uses semantic versioning, its Restyler images will have tags matching `vX.Y.Z`. Provided that's the case (true for most, but not all), we will also maintain images tagged `vX` and `vX.Y` as the latest version within that major and major-minor series respectively. Users can then rely on these tags to receive updates as they are released, but not unexpectedly update to a new major (or major-minor) version:
+
+```yaml
+restylers:
+  - clang-format:
+      image: restyled/restylers-clang-format:v16
+```
+
+Making use of a fields-style `image` value can make this even terser:
+
+```yaml
+restylers:
+  - clang-format:
+      image: {tag: v16}
+```
+
 ### Use your own image(s)
 
 One consequence of this system is that whatever you set as a `restylers[$name].image` will be pulled and run as the Restyler. This means you can maintain and use your own images:
