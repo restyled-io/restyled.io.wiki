@@ -11,7 +11,7 @@ As Restyled is a single-developer project, all matters will be handled by the fo
 
 Any parties who suspect a vulnerability or data breach should send an encrypted email to the above address.
 
-See also https://github.com/restyled-io/restyled.io/wiki/Disclosing-Security-Vulnerabilities
+_See also: https://github.com/restyled-io/restyled.io/wiki/Disclosing-Security-Vulnerabilities._
 
 ## Sensitive Data
 
