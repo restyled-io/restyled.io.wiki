@@ -6,7 +6,7 @@ Email support@restyled.io. If you like, you can encrypt emails with [this PGP ke
 
 ## Do you pay bounties?
 
-We are a single-developer project with extremely limited funds to pay bounties. While we have a nominal amount of paying users, the product does not generate enough revenue to cover operating costs costs said single-developer money each month to run. Therefore, while we will evaluate things on a case-by-case basis, but is unlikely to pay bounties.
+We are a single-developer project with extremely limited funds to pay bounties. While we have a nominal amount of paying users, the product does not generate enough revenue to cover operating costs and so costs said single-developer money each month to run. Therefore, while we will evaluate things on a case-by-case basis, but is unlikely to pay bounties.
 
 ## Known Non-Vulnerabilities
 
