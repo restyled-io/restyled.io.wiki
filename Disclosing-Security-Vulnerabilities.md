@@ -10,8 +10,8 @@ We are a single-developer project with extremely limited funds to pay bounties. 
 
 ## Known Non-Vulnerabilities
 
+Reports for any of these items will be ignored.
+
 ### DMARC
 
 We do not configure DMARC records for our domain. We do not consider this a vulnerability. Configuring DMARC is complex and error-prone and we choose not to take on that complexity as it is not necessary for our project. We do configure DKIM and SPF, our own emails show as authenticated and spoofed emails as not authenticated (via DKIM) and typically reach spam folders for this reason. Our systems to not process payments nor do they have any authentication and authorization functionality (we rely on GitHub OAuth2). We send no transactional emails and have no email-based login or password-reset functionality. Therefore, this level of security is not valuable and not necessary.
-
-**Please do not report this as a vulnerability**.
