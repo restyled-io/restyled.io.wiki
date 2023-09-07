@@ -1,5 +1,9 @@
 If Restyled is run on a private repository, and your plan doesn't allow that, you will receive this error. The error should contain a specific reason (such as having a public-only or limited repositories plan) and, if possible, a URL to upgrade. You can also upgrade your plan at any time on our [GitHub Marketplace Listing](https://github.com/marketplace/restyled-io).
 
+### GitHub Student Pack Users
+
+The GitHub Student Pack grants free private repository restyling on **repositories under your GitHub user only**. Restyled plans apply based on _repository_, not _author_. This means repositories hosted under organizations you belong to are not granted private repository restyling through your Student Pack. Such repositories wills till show Plan Upgrade Required errors unless that organization purchases a plan.
+
 ### Changing the enabled repositories in a limited plan
 
 If using a plan like _Solo_, which is limited to one private repository, Restyled will enable the first repository it sees. Which repositories are enabled or not can be changed at any time on [your profile page](https://restyled.io/profile).
