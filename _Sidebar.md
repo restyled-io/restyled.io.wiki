@@ -13,6 +13,7 @@
   - [Restyle Error 127](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error-127)
   - [Restyle Error 137](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error-137)
   - [Push Rejected](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Push-Rejected)
+  - [Git Error: bad object](https://github.com/restyled-io/restyled.io/wiki/Git-Error:-bad-object)
   - [Labels or Ignore Labels not working](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Labels-or-Ignore-Labels-not-working)
   - [Restyle PR not created](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-PR-not-created)
   - [Restyle PR not closed](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-PR-not-closed)
