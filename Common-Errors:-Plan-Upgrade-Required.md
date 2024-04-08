@@ -4,6 +4,8 @@ If Restyled is run on a private repository, and your plan doesn't allow that, yo
 
 The GitHub Student Pack grants free private repository restyling on **repositories under your GitHub user only**. Restyled plans apply based on _repository_, not _author_. This means repositories hosted under organizations you belong to are not granted private repository restyling through your Student Pack. Such repositories will still show Plan Upgrade Required errors unless that organization purchases a plan.
 
+For more details, see [here](https://github.com/restyled-io/restyled.io/wiki/Missing-GitHub-Student-Developer-Pack-Plan).
+
 ### Changing the enabled repositories in a limited plan
 
 If using a plan like _Solo_, which is limited to one private repository, Restyled will enable the first repository it sees. Which repositories are enabled or not can be changed at any time on [your profile page](https://restyled.io/profile).
