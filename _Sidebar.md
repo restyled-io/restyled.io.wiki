@@ -9,7 +9,7 @@
 - Common Errors
   - [Missing GitHub Student Developer Pack Plan](https://github.com/restyled-io/restyled.io/wiki/Missing-GitHub-Student-Developer-Pack-Plan)
   - [Plan Upgrade Required](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Plan-Upgrade-Required)
-  - [Configuration errors](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-.restyled.yaml)
+  - [Configuration Errors](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-.restyled.yaml)
   - [Restyle Errors](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error)
   - [Restyle Error 127](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error-127)
   - [Restyle Error 137](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error-137)
