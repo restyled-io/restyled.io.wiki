@@ -10,7 +10,11 @@ Restyled has 3 major repositories:
 
 [**restyled.io**](https://github.com/restyled-io/restyled.io)
 
-This is the source behind https://restyled.io, most notably its `/webhooks` endpoint. This repository also encompasses our database models and Job abstraction for en-queuing and processing restyling jobs.
+This is the source behind https://restyled.io. These are the frontend pagers users interact with, as well as an API used by `agent`s to interact with any stateful data. Its `/webhooks` endpoint is effectively a proxy for enqueuing Jobs that `agent`s then pick up.
+
+[**agent**](https://github.com/restyled-io/agent)
+
+This process runs on each of our "Restyle Machine" instances. It picks Jobs off of the queue and processes them by invoking the `restyler` CLI. It's primary responsibility is coordinate this loop and interact with our API to check plan restrictions and record Job states.
 
 [**restyler**](https://github.com/restyled-io/restyler)
 
