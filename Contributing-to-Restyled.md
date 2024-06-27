@@ -26,6 +26,10 @@ Documentation for the restyler codebase can be found [here](http://docs.restyled
 
 This is a collection of `Dockerfile`s and support files that define all our Restylers. This is where you want to go to add or fix an individual restyler. To work in here, you will likely need our [SDK](https://github.com/restyled-io/sdk). See https://github.com/restyled-io/restyled.io/wiki/Adding-a-Restyler.
 
+## Architecture
+
+![restyle-flow](https://github.com/restyled-io/restyled.io/assets/50812/3feb7186-c1f6-448b-b49b-1b80383fa232)
+
 ## Getting Help
 
 1. Open an Issue on the repository in question,
