@@ -6,8 +6,6 @@ When you open your first Pull Request, https://cla-assistant.io/ will post a red
 
 ## Repositories
 
-Restyled has 3 major repositories:
-
 [**restyled.io**](https://github.com/restyled-io/restyled.io)
 
 This is the source behind https://restyled.io. These are the frontend pagers users interact with, as well as an API used by `agent`s to interact with any stateful data. Its `/webhooks` endpoint is effectively a proxy for enqueuing Jobs that `agent`s then pick up.
