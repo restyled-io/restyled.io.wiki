@@ -19,9 +19,9 @@ jobs:
       # See below
 ```
 
-After the above steps have run, if there were style differences, they were corrected and committed. You can then do some or all of the things described below by adding more steps to the jobs.
+After the above steps have run, if there were style differences, they were corrected and committed. You can then do some or all of the things described below by adding more steps to the jobs. Note that some of these steps may require adjusting Job permissions or using a Personal Access Token.
 
-## Open a sibling PR`
+## Open a sibling PR
 
 Works for forks? **No**
 
