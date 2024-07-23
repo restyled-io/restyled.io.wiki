@@ -27,6 +27,6 @@ If you are a user of Restyled for PRs that are "same origin" (so not from forks)
 
 If you are a user of Restyled for PRs that are forks, you're experience may change. Forks are difficult for Restyled to handle generally, and we've landed on a workflow whereby Restyled makes changes and stores a patch file that can be applied by your contributor. Doing things through GitHub Actions doesn't give us the best options for storing the patch file. I hope to explore this problem during the "beta" period. Users in this group can hold off, or dive in and help decide our future.
 
-If you do nothing, you _may_ find that the hosted offering changes slightly. I will not change or remove _functionality_, but it's possible that the "view Job" experience might degrade. This is because I plan to re-architect things such that a hosted run actually invokes the GitHub Actions process (using [act](https://github.com/nektos/act)), which make come with some new constraints.
+If you do nothing, you _may_ find that the hosted offering changes slightly. I will not change or remove _functionality_, but it's possible that the "view Job" experience might degrade. This is because I plan to re-architect things such that a hosted run actually invokes the GitHub Actions process (using [act](https://github.com/nektos/act)), which may introduce constraints on the actual logged output.
 
 To my many users and contributors, thank you! Any questions, please [email](mailto:support@restyled.io).
