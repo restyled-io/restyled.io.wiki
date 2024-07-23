@@ -1,3 +1,5 @@
+Create the file `.github/workflows/restyled.yml`:
+
 ```yaml
 on:
   pull_request:
