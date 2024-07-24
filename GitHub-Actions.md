@@ -4,6 +4,8 @@
 Create the file `.github/workflows/restyled.yml`:
 
 ```yaml
+name: Restyled
+
 on:
   pull_request:
 
@@ -98,6 +100,8 @@ Works for forks? **Yes**
 ## Complete reference example
 
 ```yaml
+name: Restyled
+
 on:
   pull_request:
 
