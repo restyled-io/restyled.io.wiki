@@ -86,7 +86,7 @@ Works for forks? **Yes**
           cat <<EOM
           To apply these fixes, checkout your branch, run the following, and push:
 
-            % curl $url | git -am
+            % curl "$url" | git am
 
           EOM
 ```
