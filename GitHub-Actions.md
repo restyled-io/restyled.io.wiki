@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Before using Restyled as a GitHub Action, make sure you prevent the hosted version from running. Otherwise, they may fight over the restyled branch. This can be done by uninstalling the GitHub App entirely, or configuring it for specific repositories and excluding the one where you plan to use GitHub Actions.
+> Before using Restyled as a GitHub Action, make sure you prevent any previous hosted installation from running. Otherwise, they may fight over the restyled branch. This can be done by uninstalling the GitHub App entirely, or configuring it for specific repositories and excluding the one where you plan to use GitHub Actions.
 
 Create the file `.github/workflows/restyled.yml`:
 
