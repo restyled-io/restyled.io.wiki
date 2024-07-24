@@ -20,9 +20,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.pull_request.head.ref }}
-      - uses: restyled-io/restyler/actions/setup@main
+      - uses: restyled-io/actions/setup@v1
       - id: restyler
-        uses: restyled-io/restyler/actions/run@main
+        uses: restyled-io/actions/run@v1
 
       # See below
 ```
@@ -116,9 +116,9 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.pull_request.head.ref }}
-      - uses: restyled-io/restyler/actions/setup@main
+      - uses: restyled-io/restyler/setup@v1
       - id: restyler
-        uses: restyled-io/restyler/actions/run@main
+        uses: restyled-io/restyler/run@v1
 
       # Always make the patch available
       - if: ${{ steps.restyler.outputs.differences == 'true' }}
