@@ -4,22 +4,14 @@
 
 [Home](https://github.com/restyled-io/restyled.io/wiki/)
 
-- [Getting Started](https://github.com/restyled-io/restyled.io/wiki/Getting-Started)
-- [What to Expect](https://github.com/restyled-io/restyled.io/wiki/What-to-Expect)
 - [Supported Languages](https://docs.restyled.io/available-restylers/)
 - [Configuring](https://github.com/restyled-io/restyled.io/wiki/Configuring-Restyled)
 - [Excluding Files](https://github.com/restyled-io/restyled.io/wiki/Excluding)
 - [Disabling](https://github.com/restyled-io/restyled.io/wiki/Disabling-Restyled)
 - Common Errors
-  - [Missing GitHub Student Developer Pack Plan](https://github.com/restyled-io/restyled.io/wiki/Missing-GitHub-Student-Developer-Pack-Plan)
-  - [Plan Upgrade Required](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Plan-Upgrade-Required)
   - [Configuration Errors](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-.restyled.yaml)
   - [Restyle Errors](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error)
   - [Restyle Error 127](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error-127)
-  - [Restyle Error 137](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-Error-137)
-  - [Push Rejected](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Push-Rejected)
-  - [Git Error: bad object](https://github.com/restyled-io/restyled.io/wiki/Git-Error:-bad-object)
-  - [Git Error: Couldn't find remote ref](https://github.com/restyled-io/restyled.io/wiki/Git-Error:-Couldn't-find-remote-ref)
   - [Labels or Ignore Labels not working](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Labels-or-Ignore-Labels-not-working)
   - [Restyle PR not created](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-PR-not-created)
   - [Restyle PR not closed](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-PR-not-closed)
