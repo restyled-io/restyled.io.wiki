@@ -7,7 +7,7 @@ Welcome to the Restyled wiki! This is official documentation for the Restyled pr
 
 Wondering what Restyled is? See the [homepage](https://restyled.io).
 
-Looking to try it out? See the [GitHub Actions docs](https://github.com/restyled-io/restyled.io/wiki/GitHub+Actions).
+Looking to try it out? See the [GitHub Actions docs](https://github.com/restyled-io/actions#readme).
 
 Want to enable, disable, or otherwise configure the restyling process? See [Available Restylers](https://github.com/restyled-io/restyled.io/wiki/Available-Restylers) and [Configuring Restyled](https://github.com/restyled-io/restyled.io/wiki/Configuring-Restyled).
 
