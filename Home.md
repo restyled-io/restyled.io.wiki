@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> We are beginning to plan a move away from our hosted offering and to only supporting running Restyled as a GitHub Action. Please read more [here](https://github.com/restyled-io/restyled.io/wiki/GitHub-Actions-Pivot).
+> We are moving away from our hosted offering and to only supporting running Restyled as a GitHub Action. Please read more [here](https://github.com/restyled-io/restyled.io/wiki/GitHub-Actions-Pivot).
 
 Welcome to the Restyled wiki! This is official documentation for the Restyled project, and so editing is restricted to collaborators. If you find an error or omission, please [open an Issue](https://github.com/restyled-io/restyled.io/issues/new?labels=docs) on the main project.
 
