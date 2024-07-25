@@ -32,7 +32,7 @@ You are able to [convert your projects](https://github.com/restyled-io/restyled.
 
 ## How will this affect me?
 
-If you are a user of Restyled for PRs that are "same origin" (so not from forks). Your experience should be largely the same; you gain all the benefits mentioned above and lose nothing. With a [small GitHub workflow](https://github.com/restyled-io/restyled.io/wiki/GitHub-Actions) that runs Restyled, the behavior of fixing style and managing a sibling PR is the same. I encourage users in this group to make the switch as soon as possible.
+If you are a user of Restyled for PRs that are "same origin" (so not from forks). Your experience should be largely the same; you gain all the benefits mentioned above and lose nothing. With a [small GitHub workflow](https://github.com/restyled-io/restyled.io/actions#readme) that runs Restyled, the behavior of fixing style and managing a sibling PR is the same. I encourage users in this group to make the switch as soon as possible.
 
 If you are a user of Restyled for PRs that are forks, you're experience may change. [Forks are difficult for Restyled to handle generally](https://github.com/restyled-io/restyled.io/wiki/Common-Errors:-Restyle-PR-not-created#the-original-pr-is-from-a-fork), and we've landed on a workflow whereby Restyled makes changes and stores a patch file that can be applied by your contributor through a simple `curl|git` command. Doing things through GitHub Actions doesn't give us the best options for storing the patch file. I hope to explore this problem during the "beta" period. Users in this group can hold off, or dive in and help decide our future.
 
