@@ -1,4 +1,4 @@
-I've recently shipped a number of changes to [`restyled-io/restyler`](https://github.com/restyled-io/restyler) and corresponding [`restyled-io/actions`](https://github.com/restyled-io/actions) to Restyled's primary use-case be within a [GitHub Actions](https://docs.github.com/en/actions) workflow. I'm encouraging all users to migrate to this approach instead of jobs that get run on Restyled infrastructure. Eventually, I plan to decommission that infrastructure and support only GitHub Actions usage. Restyled will no longer be a source-available business with a free offering and paid features; it will just be an open source project. As such, I will likely re-license it AGPL, stop with the CLA, etc.
+I've recently shipped a number of changes to [`restyled-io/restyler`](https://github.com/restyled-io/restyler) and corresponding [`restyled-io/actions`](https://github.com/restyled-io/actions) to make Restyled's primary use-case be within a [GitHub Actions](https://docs.github.com/en/actions) workflow. I'm encouraging all users to migrate to this approach instead of the GitHub Marketplace App and jobs that run on Restyled-maintained infrastructure. Eventually, I plan to decommission that infrastructure and support only GitHub Actions usage. Restyled will no longer be a source-available business with a free offering and paid features; it will just be an open source project. As such, I will likely re-license it AGPL, stop with the CLA, etc.
 
 ## Why
 
@@ -19,7 +19,7 @@ This effectively closes every open issue and obviates many documented "common er
 
 ## When
 
-You are able to [convert your projects](https://github.com/restyled-io/restyled.io/wiki/GitHub-Actions) away from hosted restyling and to a GitHub actions workflow right now. How well this works will depend on your specific use-case and change over time as I continue to iterate. I plan to leave things in this state for at least 3 months collecting feedback, particularly from paid users.
+You are able to [convert your projects](https://github.com/restyled-io/actions#readme) away from hosted restyling and to a GitHub Actions workflow right now. How well this works will depend on your specific use-case and change over time as I continue to iterate. I plan to leave things in this state for at least 3 months collecting feedback, particularly from paid users.
 
 | Date | Action | Status |
 | --- | --- | -- |
