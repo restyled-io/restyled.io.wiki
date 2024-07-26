@@ -19,7 +19,7 @@
 - Reference
   - [Restyler Versions](https://github.com/restyled-io/restyled.io/wiki/Restyler-Versions)
   - [Restyler Info](https://github.com/restyled-io/restyled.io/wiki/Restyler-Info-Yaml)
-  - [Running Locally](https://github.com/restyled-io/restyled.io/wiki/Running-Restyled-Locally)
+  - [Running Locally](https://github.com/restyled-io/restyler#readme)
   - [Applying Fixes Locally](https://github.com/restyled-io/restyled.io/wiki/Applying-Fixes-Locally)
   - [Using a Custom Restyler Image](https://github.com/restyled-io/restyled.io/wiki/Using-a-Custom-Restyler-Image)
 - Development
