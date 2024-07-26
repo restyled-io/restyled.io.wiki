@@ -1,18 +1,23 @@
 > [!IMPORTANT]
-> We are moving away from our hosted offering and to only supporting running Restyled as a GitHub Action. Please read more [here](https://github.com/restyled-io/restyled.io/wiki/GitHub-Actions-Pivot).
+> If you've come here expecting documentation about our hosted offering at https://restyled.io, please read [this](https://github.com/restyled-io/restyled.io/wiki/GitHub-Actions-Pivot).
 
-Welcome to the Restyled wiki! This is official documentation for the Restyled project, and so editing is restricted to collaborators. If you find an error or omission, please [open an Issue](https://github.com/restyled-io/restyled.io/issues/new?labels=docs) on the main project.
+Restyled is a [CLI](https://github.com/restyled-io/restyler) and corresponding [GitHub Action](https://github.com/restyled-io/actions) for automatically applying style fixes to a Pull Request. It supports over 56 different [_Restylers_](https://docs.restyled.io/available-restylers/), which are thin wrappers over the auto-formatting tools you may already use today.
 
----
+## Features
 
-Wondering what Restyled is? See the [homepage](https://restyled.io).
+1. Runs on every PR every time, no need for every contributor to setup or configure anything
+1. Apply style fixes by merging a sibling PR, copy/pasting a `git am` command, or installing and running our CLI locally
+1. Zero-install, zero configuration option -- most Restylers are automatic based on file extensions
+1. Plays well with non-Restyler usage -- if you have an in-repository configuration (e.g. `.prettierrc`) it will be respected
 
-Looking to try it out? See the [GitHub Actions docs](https://github.com/restyled-io/actions#readme).
+## Getting Started
 
-Want to enable, disable, or otherwise configure the restyling process? See [Available Restylers](https://github.com/restyled-io/restyled.io/wiki/Available-Restylers) and [Configuring Restyled](https://github.com/restyled-io/restyled.io/wiki/Configuring-Restyled).
+See https://github.com/restyled-io/actions#readme.
 
-Want to contribute a missing Restyler? See [Adding a Restyler](https://github.com/restyled-io/restyled.io/wiki/Adding-a-Restyler).
+## Documentation
 
-Want to see known bugs and planned features? See [the project backlog](https://github.com/orgs/restyled-io/projects/2).
+See the sidebar :point_right: 
 
-Questions? Comments? Please [say hi](mailto:hello@restyled.io)!
+## Frequently Asked Questions
+
+TODO
