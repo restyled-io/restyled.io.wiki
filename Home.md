@@ -1,7 +1,7 @@
 > [!IMPORTANT]
 > If you've come here expecting documentation about our hosted offering at https://restyled.io, please read [this](https://github.com/restyled-io/restyled.io/wiki/GitHub-Actions-Pivot).
 
-Restyled is a [CLI](https://github.com/restyled-io/restyler) and corresponding [GitHub Action](https://github.com/restyled-io/actions) for automatically applying style fixes to a Pull Request. It supports over 56 different [_Restylers_](https://docs.restyled.io/available-restylers/), which are thin wrappers over the auto-formatting tools you may already use today.
+Restyled is a [CLI](https://github.com/restyled-io/restyler#readme) and corresponding [GitHub Action](https://github.com/restyled-io/actions#readme) for automatically applying style fixes to a Pull Request. It supports over 56 different [_Restylers_](https://docs.restyled.io/available-restylers/), which are thin wrappers over the auto-formatting tools you may already use today.
 
 ## Features
 
