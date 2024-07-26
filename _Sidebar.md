@@ -1,7 +1,3 @@
-:mega: **Please read**: [GitHub Actions Pivot](https://github.com/restyled-io/restyled.io/wiki/GitHub-Actions-Pivot)
-
----
-
 [Home](https://github.com/restyled-io/restyled.io/wiki/)
 
 - [Supported Languages](https://docs.restyled.io/available-restylers/)
