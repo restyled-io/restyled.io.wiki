@@ -1,33 +1,4 @@
-The CLI that Restyled uses to actually execute auto-fixers can be run locally as a Docker image.
-
-## Pre-requisites
-
-cURL, Docker.
-
-## Installation
-
-```console
-curl --proto '=https' --tlsv1.2 -sSf https://raw.githubusercontent.com/restyled-io/restyler/main/install | sudo sh
-```
-
-## Usage
-
-```console
-% restyle --help
-Usage: restyle [--debug] [--trace] [--color WHEN] [--host-directory DIRECTORY]
-               [--no-commit] PATH [PATH]
-
-  Restyle local files
-
-Available options:
-  --debug                  Enable debug logging
-  --trace                  Enable trace logging
-  --color WHEN             When to use color: always|never|auto
-  --host-directory DIRECTORY
-                           Working directory on host, if dockerized
-  --no-commit              Don't make commits for restyle changes
-  -h,--help                Show this help text
-```
+See https://github.com/restyled-io/restyler#readme
 
 ### Examples
 
