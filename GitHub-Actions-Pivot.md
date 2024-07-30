@@ -24,8 +24,8 @@ You are able to [convert your projects](https://github.com/restyled-io/actions#r
 | Date | Action | Status |
 | --- | --- | -- |
 | 2024-07-23 | GHA usage available | :heavy_check_mark: |
-| TBD | Paid plans no longer available from GitHub marketplace | :heavy_check_mark: |
-| TBD | Warning visible on restyled.io | :heavy_check_mark: |
+| 2024-07-26 | Paid plans no longer available from GitHub marketplace | :heavy_check_mark: |
+| 2024-07-30 | Warning visible on restyled.io | :heavy_check_mark: |
 | TBD > 3 months | Hosted usage emits an error status to PRs | |
 | TBD | Hosted usage stops accepting webhooks | |
 
