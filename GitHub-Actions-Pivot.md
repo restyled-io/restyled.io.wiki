@@ -24,11 +24,10 @@ You are able to [convert your projects](https://github.com/restyled-io/actions#r
 | Date | Action | Status |
 | --- | --- | -- |
 | 2024-07-23 | GHA usage available | :heavy_check_mark: |
-| TBD | Paid plans no longer available from GitHub marketplace | |
-| TBD | All paid users have migrated to GHA | |
+| TBD | Paid plans no longer available from GitHub marketplace | :heavy_check_mark: |
+| TBD | Warning visible on restyled.io | :heavy_check_mark: |
 | TBD > 3 months | Hosted usage emits an error status to PRs | |
-| TBD | Hosted usage will stop accepting webhooks | |
-| TBD | App removed from GitHub | |
+| TBD | Hosted usage stops accepting webhooks | |
 
 ## How will this affect me?
 
