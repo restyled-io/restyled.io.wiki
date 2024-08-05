@@ -9,7 +9,7 @@ Restylers that operate on the same file-types.
 
 1. `git`
 1. Docker
-1. The [Restyled SDK](https://github.com/restyled-io/sdk#installation)
+1. A Haskell tool-chain
 
 To get started, check out the `restyled-io/restylers`, repository:
 
@@ -38,7 +38,6 @@ You need only two files, described below.
 **./bananas/info.yaml**:
 
 ```yaml
----
 name: bananas
 version_cmd: |
   echo "v0.0.1"
@@ -74,10 +73,10 @@ CMD ["bananas"]
 
 ## 2. Test locally
 
-Build (and lint) the Docker image and run the tests:
+Build the Docker image and run the tests:
 
 ```console
-restyled restylers bananas
+./bin/test bananas
 ```
 
 **NOTE**: if this doesn't work, and you can't make it work, please still submit
