@@ -1,1 +1,1 @@
-Our documentation has moved: https://docs.restyled.io.
+Our documentation has moved to https://docs.restyled.io.
